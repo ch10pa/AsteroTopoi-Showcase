@@ -4,7 +4,7 @@
 
 **Starry Greece** is a free light pollution map and field guide for stargazing and astrophotography. It’s written in Greek. Explore **96 potential observing spots** across mainland Greece and the islands, or check the sky above a place you already know.
 
-I built it because finding a dark patch on a map was the easy part. I wanted to know where the road ended, how far I’d have to carry a tripod and whether I’d be looking south into the glow of the next town.
+I built Starry Greece because I could trace a road all the way to a beach on a map and still have no idea whether the glow from the next town would wash out the stars. I wanted to find darker skies close to home and know how far I’d have to carry a tripod once I parked.
 
 **[Explore the map](https://starry-greece.pages.dev/)** · [Τοποθεσίες / Locations](https://starry-greece.pages.dev/#locations) · [Οδηγός / Field guide](https://starry-greece.pages.dev/#guide)
 
@@ -15,6 +15,8 @@ I built it because finding a dark patch on a map was the easy part. I wanted to 
 1. Search for `Athens` on the map and pick **Αθήνα**. [Central Athens](https://starry-greece.pages.dev/#map/11/37.98376/23.72784) shows **Bortle 8**. On a scale of 1 to 9, lower means darker.
 2. Choose **Πιο κοντά σε μένα** → **Γράψε πόλη ή χωριό** and enter Athens again. The finder suggests [Charakas Beach](https://starry-greece.pages.dev/#map/pr-charakas), **Bortle 4**, 41.4 km away in a straight line.
 3. Open [Δες την τοποθεσία](https://starry-greece.pages.dev/#spot/pr-charakas) and look for **Ορίζοντας και φώτα**. The view opens southwest across the Saronic Gulf. Due south, it’s partly blocked.
+
+On a clear, moonless night, Charakas looks like a promising spot to spread out a blanket and watch the stars over the sea. I’d check for glare from the coastal road before settling in.
 
 ## Reading the map
 
