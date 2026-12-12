@@ -1,46 +1,53 @@
 # Starry Greece
 
-“Both places are Bortle 3. Which one would you take a telescope to?”
+“Where can we go tonight to see more stars and still be home by midnight?”
 
-I built **Starry Greece** for nights when I’m deciding how far to drive and where to set up. The map shows how far the glow of a town reaches into the countryside. The notes for each place tell you what the last stretch looks like, which way to face and what might shine straight into your eyes.
+**Starry Greece** is a free light pollution map and field guide for stargazing and astrophotography. It’s written in Greek. Explore **96 potential observing spots** across mainland Greece and the islands, or check the sky above a place you already know.
 
-The atlas is in Greek and covers **96 potential observing spots** across the mainland and islands.
+I built it because finding a dark patch on a map was the easy part. I wanted to know where the road ended, how far I’d have to carry a tripod and whether I’d be looking south into the glow of the next town.
 
 **[Explore the map](https://starry-greece.pages.dev/)** · [Τοποθεσίες / Locations](https://starry-greece.pages.dev/#locations) · [Οδηγός / Field guide](https://starry-greece.pages.dev/#guide)
 
 [![Starry Greece showing the glow around Athens and Thessaloniki, telescope markers across the mainland and islands, and the Bortle scale](images/starry-greece.png)](https://starry-greece.pages.dev/)
 
-## A beach or a mountain meadow?
+## A quick tour from Athens
 
-Open [Παραλία Δεβελίκι on the map](https://starry-greece.pages.dev/#map/develiki). Switch to **Δορυφορική εικόνα** for a daytime view of the coast. At [Develiki Beach](https://starry-greece.pages.dev/#spot/develiki) in Chalkidiki, the sea lies to the south. It’s a short walk to the shore, but a passing car, a boat or a nearby taverna could put a light right where you want to look.
+1. Search for `Athens` on the map and pick **Αθήνα**. [Central Athens](https://starry-greece.pages.dev/#map/11/37.98376/23.72784) shows **Bortle 8**. On a scale of 1 to 9, lower means darker.
+2. Choose **Πιο κοντά σε μένα** → **Γράψε πόλη ή χωριό** and enter Athens again. The finder suggests [Charakas Beach](https://starry-greece.pages.dev/#map/pr-charakas), **Bortle 4**, 41.4 km away in a straight line.
+3. Open [Δες την τοποθεσία](https://starry-greece.pages.dev/#spot/pr-charakas) and look for **Ορίζοντας και φώτα**. The view opens southwest across the Saronic Gulf. Due south, it’s partly blocked.
 
-Now take a look at [Λιβάδι Γκριλάς](https://starry-greece.pages.dev/#spot/lagkadia-grilas), a meadow above Lagkadia in Arcadia. It’s also Bortle 3, but here you’d be carrying your gear uphill along the Menalon Trail. The walnut trees could get in the way of a low shot. Before setting out, check whether the gate along the route stays open at night.
+## Reading the map
 
-If I were packing a heavy tripod, that walk would matter as much as the number on the map. Both profiles say **“Δεν το έχουμε ελέγξει από κοντά.”** I haven’t checked either place in person.
+- **Colours** show the estimated brightness overhead. A dark blue can turn lighter as you approach a village, even within the same Bortle class.
+- **A telescope** opens a location card. **A numbered circle** opens a list of the places grouped there.
+- **Δορυφορική εικόνα** switches to daytime satellite imagery. Try it at [Develiki Beach](https://starry-greece.pages.dev/#map/develiki) to see the hills behind the village and the open sea to the south.
+- **Found your own spot?** Tap anywhere on the coloured map and choose **Σύνδεσμος** to copy a link to that point.
 
-## Try it near home
+## Choosing a spot
 
-- **Χάρτης** · Search for a town or village, then tap the coloured map to see the estimated brightness overhead. A telescope opens a location card. A numbered circle opens a list of nearby places.
-- **Πιο κοντά σε μένα** · Enter a starting point or share your location once. The atlas calculates distances on your device and gives priority to places on the same landmass or connected by a bridge. Distances are in a straight line.
-- **Τοποθεσίες** · Filter by region, Bortle class, access or nighttime visits. Look for **Ορίζοντας και φώτα** in a profile to check which way the view opens up and where nearby lights might get in the way.
+In [Τοποθεσίες](https://starry-greece.pages.dev/#locations), filter by area, Bortle class, ease of access and visiting arrangements. The nearby finder prioritises places on the same landmass or connected by a bridge. If you opt into GPS, your device calculates the distances locally.
 
-## What changes as the sky gets brighter?
+Take the [beach near Loutra Eleftheron](https://starry-greece.pages.dev/#spot/kavala-loutra-akrogiali), west of Kavala. The map shows Bortle 3 and the sea opens up to the south. But can you park at the end of the track? Do headlights sweep across the sand? Those are the questions behind the notes on driving, parking, walking and nearby lights.
 
-In the [field guide](https://starry-greece.pages.dev/#guide/bortle), follow Vega, Deneb and Altair through the nine Bortle classes. The chart keeps the same patch of sky in view. It draws **3,480 stars** at class 1 and **20** at class 9. Try picking out the Summer Triangle at both ends of the scale.
+**“Δεν το έχουμε ελέγξει από κοντά”** means we haven’t checked the spot in person. Each profile links to its sources so you can see what to confirm before going.
 
-Those counts illustrate the difference. What you can see on a given night also depends on the Moon, the air and how long your eyes have had to adjust.
+## What happens to the faint stars?
 
-## How I built the map
+Find Vega, Deneb and Altair in the [interactive guide](https://starry-greece.pages.dev/#guide/bortle). The chart shows the same patch of sky at all nine Bortle classes, from **3,480 stars** at class 1 to **20** at class 9.
 
-I used **Leaflet** and **JavaScript** for the map and **GSAP** for the interactive guide. **Cloudflare Pages** serves the map tiles, satellite imagery and place search data alongside the site.
+The guide also covers [moonlight and weather](https://starry-greece.pages.dev/#guide/finding), [what to bring](https://starry-greece.pages.dev/#guide/visiting) and [how your eyes adjust](https://starry-greece.pages.dev/#guide/vision). Try looking at the same constellation when you arrive and again after 20 to 30 minutes in the dark.
 
-The colours are estimates of artificial sky brightness based on lighting from **2014**. They change gradually even within a single Bortle class. Zooming in reveals roads and paths, but the sky estimate still covers roughly a kilometre. A new streetlamp can make a big difference on the ground.
+## How I built it
+
+I used **JavaScript** and **Leaflet** for the map and **GSAP** for the guide. **Cloudflare Pages** serves the site, map tiles and search data. No account is needed.
+
+The [World Atlas of Artificial Night Sky Brightness](https://doi.org/10.5880/GFZ.1.4.2016.001) gives us roughly one estimate per kilometre, based on **2014 lighting data**. Zooming in can show you the path down to a beach, but it can’t tell you if someone put up a lamp there last summer.
 
 [How the estimates work](https://starry-greece.pages.dev/#about) · [Sources and licences](https://starry-greece.pages.dev/credits)
 
 ---
 
-An independent project by [@ch10pa](https://github.com/ch10pa). This repository is a public tour of the atlas. The website lives in a separate private repository.
+An independent project by [@ch10pa](https://github.com/ch10pa). This is the public showcase for Starry Greece.
 
 <details>
 <summary>Map screenshot credits</summary>
