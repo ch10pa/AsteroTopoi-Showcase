@@ -14,7 +14,7 @@ I built Starry Greece because I could trace a road all the way to a beach on a m
 
 1. Search for `Athens` on the map and pick **Αθήνα**. [Central Athens](https://starry-greece.pages.dev/#map/11/37.98376/23.72784) shows **Bortle 8**. On a scale of 1 to 9, lower means darker.
 2. Choose **Πιο κοντά σε μένα** → **Γράψε πόλη ή χωριό** and enter Athens again. The finder suggests [Charakas Beach](https://starry-greece.pages.dev/#map/pr-charakas), **Bortle 4**, 41.4 km away in a straight line.
-3. Tap the **Moon** on the beach card. Look for **Χωρίς φεγγάρι** to see when you can watch the stars without moonlight.
+3. Tap the row with the Moon. The [blue part of the bar](#what-time-should-we-go) shows when the sky is dark and the Moon is below the horizon. Gold means the Moon is up.
 4. Open [Δες την τοποθεσία](https://starry-greece.pages.dev/#spot/pr-charakas) and look for **Ορίζοντας και φώτα**. The view opens southwest across the Saronic Gulf. Due south, it’s partly blocked.
 
 On a clear, moonless night, Charakas looks like a promising spot to spread out a blanket and watch the stars over the sea. I’d check for glare from the coastal road before settling in.
@@ -26,11 +26,22 @@ On a clear, moonless night, Charakas looks like a promising spot to spread out a
 - **Δορυφορική εικόνα** switches to daytime satellite imagery. Try it at [Develiki Beach](https://starry-greece.pages.dev/#map/develiki) to see the hills behind the village and the open sea to the south.
 - **Found your own spot?** Tap anywhere on the coloured map and choose **Σύνδεσμος** to copy a link to that point.
 
-## When will the sky be darkest?
+## What time should we go?
 
-Tap a telescope or pick your own point on the [map](https://starry-greece.pages.dev/). Open the Moon panel to see its phase, how much of it is lit and when it rises and sets. The table shows both dates so you can tell which times fall after midnight.
+**Would you get a darker sky at 19:00 or 21:00?** At Charakas Beach on 12 December 2026, I’d pick **21:00**. The last daylight faded at 18:40, but the Moon stayed up until 20:00.
 
-**Blue marks the hours when daylight has faded and the Moon is below the horizon.** Gold means the Moon is up. Say the sky gets dark at 19:00 and the Moon sets at 21:00. If you want to spot faint stars, aim for 21:00 or later. If the Moon stays up until dawn, the whole bar is gold.
+<p align="center">
+  <a href="https://starry-greece.pages.dev/#map/pr-charakas"><img src="images/charakas-moon.png" width="370" alt="Charakas Beach on 12 December. The gold part ends at moonset, 20:00. The blue part lasts until dawn at 05:56." /></a>
+</p>
+
+The crescent was **13% lit**. For deciding when to go, look at the coloured bar.
+
+- **Gold, 18:40 to 20:00.** Twilight was over, but the Moon was still up.
+- **Blue, 20:00 to 05:56.** The Moon had set. **Χωρίς φεγγάρι** means “without moonlight.” That night, it lasted nearly ten hours.
+
+Some nights it works the other way round. If the Moon rises at 23:00, go **before** 23:00 while the bar is blue.
+
+[Check tonight at Charakas](https://starry-greece.pages.dev/#map/pr-charakas) or tap any point on the map. Tap the row with the Moon to see its phase, rise and set times. The [Moon guide](https://starry-greece.pages.dev/#guide/moon) shows how to plan around an early moonset or a late moonrise.
 
 ## Choosing a spot
 
@@ -44,7 +55,7 @@ Take the [beach near Loutra Eleftheron](https://starry-greece.pages.dev/#spot/ka
 
 Find Vega, Deneb and Altair in the [interactive guide](https://starry-greece.pages.dev/#guide/bortle). The chart shows the same patch of sky at all nine Bortle classes, from **3,480 stars** at class 1 to **20** at class 9.
 
-The guide also covers [moonlight and weather](https://starry-greece.pages.dev/#guide/finding), [what to bring](https://starry-greece.pages.dev/#guide/visiting) and [how your eyes adjust](https://starry-greece.pages.dev/#guide/vision). Try looking at the same constellation when you arrive and again after 20 to 30 minutes in the dark.
+The guide also covers [how to choose a spot](https://starry-greece.pages.dev/#guide/finding), [what to bring](https://starry-greece.pages.dev/#guide/visiting) and [how your eyes adjust](https://starry-greece.pages.dev/#guide/vision). Try looking at the same constellation when you arrive and again after 20 to 30 minutes in the dark.
 
 ## How I built it
 
