@@ -14,7 +14,8 @@ I built Starry Greece because I could trace a road all the way to a beach on a m
 
 1. Search for `Athens` on the map and pick **Αθήνα**. [Central Athens](https://starry-greece.pages.dev/#map/11/37.98376/23.72784) shows **Bortle 8**. On a scale of 1 to 9, lower means darker.
 2. Choose **Πιο κοντά σε μένα** → **Γράψε πόλη ή χωριό** and enter Athens again. The finder suggests [Charakas Beach](https://starry-greece.pages.dev/#map/pr-charakas), **Bortle 4**, 41.4 km away in a straight line.
-3. Open [Δες την τοποθεσία](https://starry-greece.pages.dev/#spot/pr-charakas) and look for **Ορίζοντας και φώτα**. The view opens southwest across the Saronic Gulf. Due south, it’s partly blocked.
+3. Tap the **Moon** on the beach card. Look for **Χωρίς φεγγάρι** to see when you can watch the stars without moonlight.
+4. Open [Δες την τοποθεσία](https://starry-greece.pages.dev/#spot/pr-charakas) and look for **Ορίζοντας και φώτα**. The view opens southwest across the Saronic Gulf. Due south, it’s partly blocked.
 
 On a clear, moonless night, Charakas looks like a promising spot to spread out a blanket and watch the stars over the sea. I’d check for glare from the coastal road before settling in.
 
@@ -24,6 +25,12 @@ On a clear, moonless night, Charakas looks like a promising spot to spread out a
 - **A telescope** opens a location card. **A numbered circle** opens a list of the places grouped there.
 - **Δορυφορική εικόνα** switches to daytime satellite imagery. Try it at [Develiki Beach](https://starry-greece.pages.dev/#map/develiki) to see the hills behind the village and the open sea to the south.
 - **Found your own spot?** Tap anywhere on the coloured map and choose **Σύνδεσμος** to copy a link to that point.
+
+## When will the sky be darkest?
+
+Tap a telescope or pick your own point on the [map](https://starry-greece.pages.dev/). Open the Moon panel to see its phase, how much of it is lit and when it rises and sets. The table shows both dates so you can tell which times fall after midnight.
+
+**Blue marks the hours when daylight has faded and the Moon is below the horizon.** Gold means the Moon is up. Say the sky gets dark at 19:00 and the Moon sets at 21:00. If you want to spot faint stars, aim for 21:00 or later. If the Moon stays up until dawn, the whole bar is gold.
 
 ## Choosing a spot
 
@@ -41,7 +48,7 @@ The guide also covers [moonlight and weather](https://starry-greece.pages.dev/#g
 
 ## How I built it
 
-I used **JavaScript** and **Leaflet** for the map and **GSAP** for the guide. **Cloudflare Pages** serves the site, map tiles and search data. No account is needed.
+I used **JavaScript** and **Leaflet** for the map and **GSAP** for the guide. [SunCalc](https://github.com/mourner/suncalc) calculates the Moon and twilight times on your device. **Cloudflare Pages** serves the site, map tiles and search data. No account is needed.
 
 The [World Atlas of Artificial Night Sky Brightness](https://doi.org/10.5880/GFZ.1.4.2016.001) gives us roughly one estimate per kilometre, based on **2014 lighting data**. Zooming in can show you the path down to a beach, but it can’t tell you if someone put up a lamp there last summer.
 
